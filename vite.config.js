@@ -8,6 +8,19 @@ export default defineConfig({
             input: ['resources/css/app.css', 'resources/js/app.js'],
             refresh: true,
         }),
-        tailwindcss(),
+        tailwindcss({
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-blue': '#0A1828',
+                        'turquoise': '#178582',
+                        'royal-gold': '#BFA181',
+            },
+                    fontFamily: {
+                        'passions': ['"Passions Conflict"', 'cursive']
+                    }
+                }
+            }
+        }),
     ],
 });
