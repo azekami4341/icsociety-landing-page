@@ -13,13 +13,25 @@
 
     <div class="flex-grow">
         <nav class="bg-white shadow">
-            <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-                <p class="text-2xl font-passions text-indigo-600">Inert Computer Society</p>
+            <div class="   sm:flex  container mx-auto px-6 py-4 hidden justify-between items-center">
+                <p class="text-2xl font-passions text-indigo-600">icsociety</p>
                 
                 <div class="space-x-4">
                     <a href="" class="text-gray-600 hover:text-indigo-500">Login</a>
                     <a href="" class="bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700">Daftar</a>
                 </div>
+            </div>
+        </nav>
+        {{-- Mobile --}}
+        <nav class="sm:hidden flex justify-between mx-auto px-6 py-4 shadow items-center justify-items-center">
+            <div>
+                <p class="text-2xl font-passions text-indigo-600">icsociety</p>
+            </div>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-8">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+</svg>
+
             </div>
         </nav>
 
